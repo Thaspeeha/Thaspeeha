@@ -74,9 +74,9 @@ Participated in a structured AI/ML programme with weekly live sessions covering 
 
 `Jun 2025 — Jul 2025` · `Remote`
 
-•	Co-developed a Python-based simulation engine for engineering computations, working with senior developers on the software and with engineers on the calculations to implement back-end logic and scalable algorithms.
-•	Assisted in automating hydraulic engineering calculations, reducing manual effort and turnaround time.
-•	Supported system testing, validation, and user acceptance testing (UAT) to ensure quality and stability of deployments.
+-	Co-developed a Python-based simulation engine for engineering computations, working with senior developers on the software and with engineers on the calculations to implement back-end logic and scalable algorithms.
+-	Assisted in automating hydraulic engineering calculations, reducing manual effort and turnaround time.
+-	Supported system testing, validation, and user acceptance testing (UAT) to ensure quality and stability of deployments.
 
 ---
 
@@ -86,9 +86,9 @@ Participated in a structured AI/ML programme with weekly live sessions covering 
 
 `Aug 2025 — Dec 2025` · `Remote`
 
-•	Contributed to front-end development of a SaaS platform, building responsive UI components and data-driven interfaces.
-•	Collaborated with fellow developers and a senior developer to translate user requirements into functionality, improving usability through iterative feature implementation.
-•	Strengthened code quality and reliability through code review and testing.
+-	Contributed to front-end development of a SaaS platform, building responsive UI components and data-driven interfaces.
+-	Collaborated with fellow developers and a senior developer to translate user requirements into functionality, improving usability through iterative feature implementation.
+-	Strengthened code quality and reliability through code review and testing.
 
 ---
 
