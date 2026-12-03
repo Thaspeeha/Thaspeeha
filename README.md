@@ -168,7 +168,7 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 `AI` · `Sustainability` · `Climate` · `Education` · `Health` · `Automation` · `Product Innovation`
 
 <h3>
-  💡 MISSION 08 - UAE Hackathon 2026
+  🏛️ MISSION 08 - UAE Hackathon 2026
   <img src="https://img.shields.io/badge/November%202026-0B5D55?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
