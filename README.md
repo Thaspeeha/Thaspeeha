@@ -165,8 +165,6 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 
 **[Payit App Features Pitch](https://github.com/Thaspeeha/Payit-App-Features-Pitch)**
 
-### 🧭 THEMES
-
 `AI` · `Sustainability` · `Climate` · `Education` · `Health` · `Automation` · `Product Innovation`
 
 <h3>
@@ -175,8 +173,6 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 </h3>
 
 **[Tayseer](https://github.com/Thaspeeha/tayseer)**
-
-### 🧭 THEMES
 
 `AI` · `Education` · `GovTech` · `Automation` · `Digital Identity` · `Policy Intelligence` · `Zero Bureaucracy` · `UAE Innovation`
 
