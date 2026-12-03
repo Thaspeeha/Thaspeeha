@@ -74,7 +74,9 @@ Participated in a structured AI/ML programme with weekly live sessions covering 
 
 `Jun 2025 — Jul 2025` · `Remote`
 
-Worked on a Python-based simulation engine for engineering computations, translating mathematical formulas into backend algorithms and supporting testing, validation, and documentation.
+•	Co-developed a Python-based simulation engine for engineering computations, working with senior developers on the software and with engineers on the calculations to implement back-end logic and scalable algorithms.
+•	Assisted in automating hydraulic engineering calculations, reducing manual effort and turnaround time.
+•	Supported system testing, validation, and user acceptance testing (UAT) to ensure quality and stability of deployments.
 
 ---
 
@@ -84,7 +86,9 @@ Worked on a Python-based simulation engine for engineering computations, transla
 
 `Aug 2025 — Dec 2025` · `Remote`
 
-Contributed to SaaS frontend development by building responsive UI components and data-driven interfaces, translating requirements into usable features, and collaborating on testing and code review.
+•	Contributed to front-end development of a SaaS platform, building responsive UI components and data-driven interfaces.
+•	Collaborated with fellow developers and a senior developer to translate user requirements into functionality, improving usability through iterative feature implementation.
+•	Strengthened code quality and reliability through code review and testing.
 
 ---
 
@@ -95,11 +99,11 @@ Contributed to SaaS frontend development by building responsive UI components an
 A collection of challenges where I explored AI, sustainability, education, climate, health, automation, and product innovation.
 
 <h3>
-  🌱 MISSION 01 - TerraQuest
+  🌱 MISSION 01 - National Student Competition on Technology and Sustainability - RAK EISC 2026
   <img src="https://img.shields.io/badge/Nov%202025%20%E2%86%92%20Jan%202026-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
-**[National Student Competition on Technology and Sustainability - RAK EISC 2026](https://github.com/Thaspeeha/Terra-Quest)**
+**[TerraQuest](https://github.com/Thaspeeha/Terra-Quest)**
 
 A gamified sustainability platform designed to turn environmentally friendly actions into measurable impact.
 
@@ -108,32 +112,32 @@ ECO ACTION → USER ENGAGEMENT → MEASURABLE IMPACT
 `🌱 EISC 2026` · `🏆 WINNER` · `🎮 GAMIFICATION` · `🌍 SUSTAINABILITY`
 
 <h3>
-  🏁 MISSION 02 - SehaQuest
+  🏁 MISSION 02 - Create Apps Championship 2025-26
   <img src="https://img.shields.io/badge/Dec%202025%20%E2%86%92%20Feb%202026-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
-**[Create Apps Championship 2025-26](https://github.com/Thaspeeha/Seha-Quest)**
+**[SehaQuest](https://github.com/Thaspeeha/Seha-Quest)**
 
 <h3>
-  🤖 MISSION 03 - Nova Health
+  🤖 MISSION 03 - AI Genesis 2025
   <img src="https://img.shields.io/badge/Nov%202025-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
-**[AI Genesis 2025](https://github.com/Thaspeeha/Nova-Health)**
+**[Nova Health ](https://github.com/Thaspeeha/Nova-Health)**
 
 <h3>
-  ☕ MISSION 04 - StarBrew Lens
+  ☕ MISSION 04 - META x Starbucks Student Hackathon 2025 
   <img src="https://img.shields.io/badge/Nov%202025-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
-**[META x Starbucks Student Hackathon 2025](https://github.com/Thaspeeha/StarBrew-Lens)**
+**[StarBrew Lens](https://github.com/Thaspeeha/StarBrew-Lens)**
 
 <h3>
-  🌡️ MISSION 05 - UAE HeatLens
+  🌡️ MISSION 05 - Innovation Hackathon 2025
   <img src="https://img.shields.io/badge/October%202025-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
-**[Innovation Hackathon 2025](https://github.com/Thaspeeha/Urban-Heat)**
+**[UAE HeatLens](https://github.com/Thaspeeha/Urban-Heat)**
 
 An urban analytics concept focused on understanding and mitigating Urban Heat Island effects in dense environments such as Downtown Dubai.
 
@@ -144,11 +148,11 @@ Built around the intersection of:
 AI × Data × Sustainability × Urban Innovation
 
 <h3>
-  🛰️ MISSION 06 - NASA Space Apps
+  🛰️ MISSION 06 - NASA Space Apps 2025
   <img src="https://img.shields.io/badge/October%202025-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
-**[NASA Space Apps Challenge 2025](https://github.com/Thaspeeha/Anthos-Terra-NASA-2025)**
+**[Anthos Terra](https://github.com/Thaspeeha/Anthos-Terra-NASA-2025)**
 
 A platform for monitoring, analysing and forecasting plant blooming events using Earth-observation data and open datasets.
 
@@ -165,6 +169,17 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 
 `AI` · `Sustainability` · `Climate` · `Education` · `Health` · `Automation` · `Product Innovation`
 
+<h3>
+  💡 MISSION 08 - UAE Hackathon 2026
+  <img src="https://img.shields.io/badge/November%202026-0B5D55?style=flat-square&logo=calendar&logoColor=white" align="right"/>
+</h3>
+
+**[Tayseer](https://github.com/Thaspeeha/tayseer)**
+
+### 🧭 THEMES
+
+`AI` · `Education` · `GovTech` · `Automation` · `Digital Identity` · `Policy Intelligence` · `Zero Bureaucracy` · `UAE Innovation`
+
 ---
 
 ## 05 // 💻 ACADEMIC MISSIONS
@@ -172,7 +187,7 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 > **Not just projects. Experiments in turning ideas into systems.**
 
 <h3>
-  🧠 MISSION 08 - Explainable AI
+  🧠 MISSION 09 - Explainable AI
   <img src="https://img.shields.io/badge/Oct%202025%20%E2%86%92%20May%202026-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
