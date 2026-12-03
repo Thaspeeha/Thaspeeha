@@ -172,7 +172,7 @@ A platform for monitoring, analysing and forecasting plant blooming events using
   <img src="https://img.shields.io/badge/November%202026-0B5D55?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
-**[Tayseer](https://github.com/Thaspeeha/tayseer)**
+**[Tayseer](https://github.com/nizalia0206/tayseer)**
 
 `AI` · `Education` · `GovTech` · `Automation` · `Digital Identity` · `Policy Intelligence` · `Zero Bureaucracy` · `UAE Innovation`
 
