@@ -264,7 +264,7 @@ Best model
 2 phases ( AWS AI Practitioner Challenge Phase (Mar - June), 'Completed' -> Future AWS AI Programmer Nanodegree Phase, 'Aug 2026 - Present' )
 
 <div align="center">
-<img src="training-deck-animated.svg" alt="Training Deck"/>
+<img src="training-animated.svg" alt="Training"/>
 </div>
 
 ---
