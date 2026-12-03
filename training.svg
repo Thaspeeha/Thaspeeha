@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%" style="background: #090C15; font-family: &#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, Consolas, monospace;">
+  <defs>
+    
+    <filter id="glow-cyan" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glow-amber" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glow-emerald" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <linearGradient id="bg-grid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1423" />
+      <stop offset="100%" stop-color="#07090F" />
+    </linearGradient>
+
+    
+    <radialGradient id="planet-samsung" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#73F6FF" />
+      <stop offset="50%" stop-color="#0088FF" />
+      <stop offset="95%" stop-color="#051538" />
+    </radialGradient>
+
+    
+    <radialGradient id="planet-aws" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF0A0" />
+      <stop offset="40%" stop-color="#FF9900" />
+      <stop offset="85%" stop-color="#FF4500" />
+      <stop offset="100%" stop-color="#2A0800" />
+    </radialGradient>
+
+    
+    <radialGradient id="planet-node3" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#B8FFE6" />
+      <stop offset="45%" stop-color="#00E676" />
+      <stop offset="85%" stop-color="#00796B" />
+      <stop offset="100%" stop-color="#031F1C" />
+    </radialGradient>
+    
+    
+    <linearGradient id="traj-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#FF9900" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#00FF9D" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  
+  <style>
+    @keyframes dash {
+      to { stroke-dashoffset: -40; }
+    }
+    @keyframes pulse-ring {
+      0% { r: 38px; opacity: 0.8; stroke-width: 2px; }
+      100% { r: 75px; opacity: 0; stroke-width: 0.5px; }
+    }
+    @keyframes rotate-radar {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+    .grid-line { stroke: #1A2338; stroke-width: 1; opacity: 0.4; }
+    .traj-path { stroke: url(#traj-grad); stroke-width: 2.5; stroke-dasharray: 8 6; animation: dash 2s linear infinite; }
+    .pulse-circle { animation: pulse-ring 3s cubic-bezier(0.215, 0.61, 0.355, 1) infinite; transform-box: fill-box; transform-origin: center; }
+    .radar-sweep { transform-box: fill-box; transform-origin: center; animation: rotate-radar 7s linear infinite; }
+    .status-blink { animation: blink 1.5s ease-in-out infinite; }
+    .hud-text { fill: #8E9BAE; font-size: 10px; letter-spacing: 1px; }
+    .title-text { fill: #FFFFFF; font-weight: 700; font-size: 12px; letter-spacing: 0.4px; }
+    .tag-text { font-size: 9px; font-weight: 600; letter-spacing: 0.5px; }
+  </style>
+
+  
+  <rect width="800" height="500" fill="url(#bg-grid)" />
+
+  
+  <g class="grid-layer">
+    <line x1="0" y1="100" x2="800" y2="100" class="grid-line" />
+    <line x1="0" y1="200" x2="800" y2="200" class="grid-line" />
+    <line x1="0" y1="300" x2="800" y2="300" class="grid-line" />
+    <line x1="0" y1="400" x2="800" y2="400" class="grid-line" />
+    <line x1="150" y1="0" x2="150" y2="500" class="grid-line" />
+    <line x1="300" y1="0" x2="300" y2="500" class="grid-line" />
+    <line x1="450" y1="0" x2="450" y2="500" class="grid-line" />
+    <line x1="600" y1="0" x2="600" y2="500" class="grid-line" />
+  </g>
+
+  
+  <g fill="#4A5A80" opacity="0.6">
+    <circle cx="80" cy="70" r="1" />
+    <circle cx="280" cy="110" r="1.5" />
+    <circle cx="420" cy="60" r="1" />
+    <circle cx="720" cy="95" r="1.5" />
+    <circle cx="110" cy="420" r="1" />
+    <circle cx="510" cy="445" r="1.5" />
+    <circle cx="755" cy="240" r="1" />
+    <circle cx="330" cy="215" r="1" />
+  </g>
+
+  
+  <g transform="translate(30, 35)">
+    <text x="0" y="0" class="hud-text" fill="#00F0FF" font-weight="bold">// SYSTEM: NAV-ORBITAL // SECTOR 08</text>
+    <text x="0" y="16" class="title-text" font-size="13" fill="#FFFFFF">TRAINING DECK — OPERATOR EXPANSION MAP</text>
+    <line x1="0" y1="26" x2="740" y2="26" stroke="#1E2A45" stroke-width="1.5" />
+    <line x1="0" y1="26" x2="180" y2="26" stroke="#00F0FF" stroke-width="1.5" />
+  </g>
+
+  
+  <path id="orbital-route" d="M 145 275 Q 275 365 405 235 T 665 265" fill="none" class="traj-path" />
+  <path d="M 665 265 Q 725 220 765 165" fill="none" stroke="#2A3855" stroke-dasharray="4 4" stroke-width="1.5" />
+
+  
+  <g>
+    <path d="M -8 -5 L 8 0 L -8 5 L -4 0 Z" fill="#00FF9D" filter="url(#glow-cyan)">
+      <animateMotion path="M 145 275 Q 275 365 405 235 T 665 265" rotate="auto" dur="8s" repeatCount="indefinite" />
+    </path>
+    <circle r="4" fill="none" stroke="#00FF9D" stroke-width="1.5" opacity="0.8">
+      <animateMotion path="M 145 275 Q 275 365 405 235 T 665 265" rotate="auto" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="r" values="2;12;2" dur="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g transform="translate(145, 275)">
+    
+    <ellipse rx="56" ry="19" fill="none" stroke="#00F0FF" stroke-width="1" opacity="0.25" transform="rotate(-15)" />
+    <ellipse rx="56" ry="19" fill="none" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="18 9" opacity="0.6" transform="rotate(-15)" />
+
+    
+    <circle r="32" fill="url(#planet-samsung)" filter="url(#glow-cyan)" />
+    <circle r="32" fill="none" stroke="#00F0FF" stroke-width="1" opacity="0.6" />
+    
+    
+    <circle cx="-50" cy="10" r="3.5" fill="#00F0FF" filter="url(#glow-cyan)" />
+    <line x1="-50" y1="10" x2="-22" y2="4" stroke="#00F0FF" stroke-width="0.8" opacity="0.4" />
+
+    
+    <circle cx="21" cy="-21" r="10" fill="#090C15" stroke="#00F0FF" stroke-width="1.5" />
+    <path d="M 17 -21 L 20 -18 L 25 -24" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <g transform="translate(-115, 50)">
+      <rect x="0" y="0" width="220" height="90" rx="6" fill="#0D1220" fill-opacity="0.92" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.5" />
+      <path d="M 0 6 L 0 0 L 220 0 L 220 6" fill="none" stroke="#00F0FF" stroke-width="2" />
+      
+      <text x="12" y="18" class="tag-text" fill="#00F0FF">● COMPLETED COURSE</text>
+      <text x="12" y="35" class="title-text" fill="#FFFFFF">Samsung Innovation Campus</text>
+      <text x="12" y="49" class="hud-text" fill="#A0AEC0">OCT 2025 — NOV 2025</text>
+      
+      
+      <rect x="12" y="61" width="45" height="16" rx="3" fill="#162238" stroke="#00F0FF" stroke-opacity="0.3" />
+      <text x="34" y="72" text-anchor="middle" font-size="8" fill="#73F6FF" font-weight="bold">AI/ML</text>
+      
+      <rect x="62" y="61" width="60" height="16" rx="3" fill="#162238" stroke="#00F0FF" stroke-opacity="0.3" />
+      <text x="92" y="72" text-anchor="middle" font-size="8" fill="#73F6FF" font-weight="bold">MODEL DEV</text>
+      
+      <rect x="127" y="61" width="60" height="16" rx="3" fill="#162238" stroke="#00F0FF" stroke-opacity="0.3" />
+      <text x="157" y="72" text-anchor="middle" font-size="8" fill="#73F6FF" font-weight="bold">APPLIED AI</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(405, 235)">
+    
+    <ellipse rx="60" ry="20" fill="none" stroke="#FF9900" stroke-width="1" opacity="0.25" transform="rotate(12)" />
+    <ellipse rx="60" ry="20" fill="none" stroke="#FF9900" stroke-width="1.5" stroke-dasharray="22 10" opacity="0.6" transform="rotate(12)" />
+
+    
+    <circle r="34" fill="url(#planet-aws)" filter="url(#glow-amber)" />
+    <circle r="34" fill="none" stroke="#FFD000" stroke-width="1.2" opacity="0.75" />
+
+    
+    <circle cx="23" cy="-23" r="10" fill="#090C15" stroke="#FF9900" stroke-width="1.5" />
+    <path d="M 19 -23 L 22 -20 L 27 -26" fill="none" stroke="#FF9900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <g transform="translate(-145, -155)">
+      <rect x="0" y="0" width="290" height="104" rx="6" fill="#140E0A" fill-opacity="0.92" stroke="#FF9900" stroke-width="1.5" />
+      <path d="M 0 0 L 290 0 L 290 4 L 0 4 Z" fill="#FF9900" />
+      
+      <text x="12" y="20" class="tag-text" fill="#FF9900">● COMPLETED COURSE</text>
+      <text x="12" y="38" class="title-text" fill="#FFFFFF">Future AWS AI Programmer Nanodegree</text>
+      <text x="12" y="52" class="hud-text" fill="#FFD000" font-weight="bold">Udacity × AWS</text>
+      <text x="12" y="66" class="hud-text" fill="#A0AEC0">AUG 2026 — DEC 2026</text>
+      
+      
+      <rect x="12" y="76" width="28" height="16" rx="3" fill="#2A1800" stroke="#FF9900" stroke-opacity="0.4" />
+      <text x="26" y="87" text-anchor="middle" font-size="8" fill="#FFB700" font-weight="bold">AI</text>
+      
+      <rect x="45" y="76" width="48" height="16" rx="3" fill="#2A1800" stroke="#FF9900" stroke-opacity="0.4" />
+      <text x="69" y="87" text-anchor="middle" font-size="8" fill="#FFB700" font-weight="bold">PYTHON</text>
+
+      <rect x="98" y="76" width="34" height="16" rx="3" fill="#2A1800" stroke="#FF9900" stroke-opacity="0.4" />
+      <text x="115" y="87" text-anchor="middle" font-size="8" fill="#FFB700" font-weight="bold">AWS</text>
+
+      <rect x="137" y="76" width="92" height="16" rx="3" fill="#2A1800" stroke="#FF9900" stroke-opacity="0.4" />
+      <text x="183" y="87" text-anchor="middle" font-size="8" fill="#FFB700" font-weight="bold">MACHINE LEARNING</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(665, 265)">
+    
+    <circle r="38" fill="none" stroke="#00FF9D" class="pulse-circle" />
+    <circle r="52" fill="none" stroke="#00E676" class="pulse-circle" style="animation-delay: 1.2s;" />
+
+    
+    <circle r="46" fill="none" stroke="#00FF9D" stroke-width="1" stroke-dasharray="6 6" opacity="0.6" />
+    <circle r="52" fill="none" stroke="#69F0AE" stroke-width="1.5" stroke-dasharray="36 18 8 18" class="radar-sweep" />
+
+    
+    <path d="M -58 0 L -46 0 M 46 0 L 58 0 M 0 -58 L 0 -46 M 0 46 L 0 58" stroke="#00FF9D" stroke-width="1.5" />
+
+    
+    <circle r="35" fill="url(#planet-node3)" filter="url(#glow-emerald)" />
+    <circle r="35" fill="none" stroke="#69F0AE" stroke-width="1.5" opacity="0.85" />
+
+    
+    <circle cx="25" cy="-25" r="9" fill="#090C15" stroke="#00FF9D" stroke-width="1.5" />
+    <circle cx="25" cy="-25" r="3.5" fill="#00FF9D" class="status-blink" filter="url(#glow-emerald)" />
+
+    
+    <g transform="translate(-145, 58)">
+      <rect x="0" y="0" width="250" height="86" rx="6" fill="#081714" fill-opacity="0.92" stroke="#00FF9D" stroke-width="1.5" />
+      <path d="M 0 0 L 250 0 L 250 4 L 0 4 Z" fill="#00FF9D" />
+      
+      <circle cx="16" cy="18" r="4" fill="#00FF9D" class="status-blink" />
+      <text x="26" y="21" class="tag-text" fill="#00FF9D">SCANNING HORIZON // OPEN</text>
+      
+      <text x="12" y="42" class="title-text" fill="#FFFFFF">Looking for Explorations</text>
+      <text x="12" y="62" class="hud-text" fill="#69F0AE">AWAITING NEXT MISSION...</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(765, 145)" opacity="0.45">
+    <circle r="14" fill="none" stroke="#5A6B8C" stroke-width="1.2" stroke-dasharray="3 3" />
+    <circle r="4" fill="#3B4A6B" />
+    <text x="-12" y="26" text-anchor="middle" font-size="7" fill="#7A8B9E" font-family="monospace">NEXT_SECTOR</text>
+  </g>
+
+  
+  <g transform="translate(30, 480)">
+    <text x="0" y="0" class="hud-text" fill="#4A5A80">COORD: 24.89°N / 67.01°E  |  ACTIVE WAYPOINT: SECTOR_03  |  TRAJECTORY: EXPANDING CAPABILITIES</text>
+  </g>
+</svg>
