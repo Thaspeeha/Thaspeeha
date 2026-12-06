@@ -338,3 +338,13 @@ Best model
 </div>
 
 ---
+
+## 🎬 Featured Reel
+
+<p align="center">
+  <a href="YOUR_VIDEO_URL" target="_blank">
+    <img src="YOUR_THUMBNAIL_URL" 
+         width="700" 
+         alt="Watch my short reel"/>
+  </a>
+</p>
