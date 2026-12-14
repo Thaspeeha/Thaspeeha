@@ -273,6 +273,7 @@ Best model
 
 > **Signals from missions worth remembering.**
 
+- **[Featured in UWL-RAK INSPERIA'25-26](https://heyzine.com/flip-book/4b54d136d8.html#page/16)**
 - **[Samsung Innovation Campus 2025](https://www.linkedin.com/pulse/ai-office-collaboration-samsung-gulf-electronics-qjncf/?trackingId=gPlXcmdYjwdB2ev9GQpWCw%3D%3D)**, **[Highlights](https://www.linkedin.com/posts/activity-7430534029713694720--pKb?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEQitS8B9Zd9iJzEX1DtzEumSWLNC8Z3hxw)** — Featured for participating in the Samsung Innovation Program, celebrated the graduation of 130 students from across the Emirates.
 - **[NASA Space Apps Challenge 2025](https://www.linkedin.com/posts/william-ed-obryan_nasa-nasaspaceappschallenge-uae-activity-7400464443588894720-zSlm?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEQitS8B9Zd9iJzEX1DtzEumSWLNC8Z3hxw)**, **[Highlights](https://www.linkedin.com/posts/thaspeeha-vahithu-a139b627a_nasaspaceappschallenge-futureai-myamazingteam-activity-7399496282043613185-Pwhx?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEQitS8B9Zd9iJzEX1DtzEumSWLNC8Z3hxw)**
 - **[RAK EISC 2026](https://www.linkedin.com/posts/thaspeeha-vahithu-a139b627a_excited-amazingteam-iwam2026-activity-7425955501693227008-6vzG?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEQitS8B9Zd9iJzEX1DtzEumSWLNC8Z3hxw)**
@@ -338,13 +339,3 @@ Best model
 </div>
 
 ---
-
-## 🎬 Featured Reel
-
-<p align="center">
-  <a href="YOUR_VIDEO_URL" target="_blank">
-    <img src="YOUR_THUMBNAIL_URL" 
-         width="700" 
-         alt="Watch my short reel"/>
-  </a>
-</p>
