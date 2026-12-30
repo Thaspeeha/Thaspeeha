@@ -111,12 +111,16 @@ ECO ACTION → USER ENGAGEMENT → MEASURABLE IMPACT
 
 `🌱 EISC 2026` · `🏆 WINNER` · `🎮 GAMIFICATION` · `🌍 SUSTAINABILITY`
 
+*Collaborative project*
+
 <h3>
   🏁 MISSION 02 - Create Apps Championship 2025-26
   <img src="https://img.shields.io/badge/Dec%202025%20%E2%86%92%20Feb%202026-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
 **[SehaQuest](https://github.com/Thaspeeha/Seha-Quest)**
+
+*Collaborative project*
 
 <h3>
   🤖 MISSION 03 - AI Genesis 2025
@@ -125,12 +129,16 @@ ECO ACTION → USER ENGAGEMENT → MEASURABLE IMPACT
 
 **[Nova Health ](https://github.com/Thaspeeha/Nova-Health)**
 
+*Collaborative project*
+
 <h3>
   ☕ MISSION 04 - META x Starbucks Student Hackathon 2025 
   <img src="https://img.shields.io/badge/Nov%202025-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
 </h3>
 
 **[StarBrew Lens](https://github.com/Thaspeeha/StarBrew-Lens)**
+
+*Collaborative project*
 
 <h3>
   🌡️ MISSION 05 - Innovation Hackathon 2025
@@ -147,6 +155,8 @@ Built around the intersection of:
 
 AI × Data × Sustainability × Urban Innovation
 
+*Collaborative project*
+
 <h3>
   🛰️ MISSION 06 - NASA Space Apps 2025
   <img src="https://img.shields.io/badge/October%202025-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
@@ -158,6 +168,8 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 
 `🏆 LOCAL WINNER` · `🌍 GLOBAL NOMINEE` · `🏆 HONORABLE MENTION` · `🛰️ NASA SPACE APPS 2025`
 
+*Collaborative project*
+
 <h3>
   💡 MISSION 07 - Payit App Features Pitch
   <img src="https://img.shields.io/badge/October%202023-6366F1?style=flat-square&logo=calendar&logoColor=white" align="right"/>
@@ -167,6 +179,8 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 
 `AI` · `Sustainability` · `Climate` · `Education` · `Health` · `Automation` · `Product Innovation`
 
+*Collaborative project*
+
 <h3>
   🏛️ MISSION 08 - UAE Hackathon 2026
   <img src="https://img.shields.io/badge/November%202026-0B5D55?style=flat-square&logo=calendar&logoColor=white" align="right"/>
@@ -175,6 +189,21 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 **[Tayseer](https://github.com/nizalia0206/tayseer)**
 
 `AI` · `Education` · `GovTech` · `Automation` · `Digital Identity` · `Policy Intelligence` · `Zero Bureaucracy` · `UAE Innovation`
+
+*Collaborative project*
+
+<h3>
+  🛰️ MISSION 09 - Tatweer Hackathon Edition 2-2026
+  <img src="https://img.shields.io/badge/December%202026-0B5D55?style=flat-square&logo=calendar&logoColor=white" align="right"/>
+</h3>
+
+**[CoraNova – From Space to Shore](https://github.com/sanjithamhd/CoraNova)**
+
+A satellite-based coastal monitoring and early-warning platform designed to detect unusual water-colour changes and potential harmful algal blooms along the Mirfa–Marawah coastline in Al Dhafra, UAE.
+
+`🛰️ EARTH OBSERVATION` · `🌊 MARINE CONSERVATION` · `🌱 SUSTAINABILITY` · `AI × ENVIRONMENT`
+
+*Collaborative project*
 
 ---
 
