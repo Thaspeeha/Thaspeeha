@@ -201,7 +201,7 @@ A platform for monitoring, analysing and forecasting plant blooming events using
 
 A satellite-based coastal monitoring and early-warning platform designed to detect unusual water-colour changes and potential harmful algal blooms along the Mirfa–Marawah coastline in Al Dhafra, UAE.
 
-`🛰️ EARTH OBSERVATION` · `🌊 MARINE CONSERVATION` · `🌱 SUSTAINABILITY` · `AI × ENVIRONMENT`
+`🛰️ Earth Observation` · `🌊 Marine Conservation` · `🌱 Sustainability` · `AI × Environment`
 
 *Collaborative project*
 
